@@ -10,11 +10,15 @@ import Projects from "@/components/Projects.astro"
 import SectionContainer from "@/components/SectionContainer.astro"
 import Hero from "@/components/Hero.astro"
 import TitleSection from "@/components/TitleSection.astro"
+import TitleCenter from "@/components/TittleCenter.astro"
+import Conocimientos from "@/components/conocimientos.astro"
+
+import brain from "@/components/icons/front/brain-svgrepo-com.svg";
 ---
 
 <Layout
-  title="Porfolio de midudev - Desarrollador y Programador Web con 15 años de experiencia"
-  description="Contrata a midudev para crear tu aplicación web o móvil. Desarrollador Web y Creador de Contenido. Especializado en crear aplicaciones únicas."
+  title="Porfolio - Carlos Albarrán - Desarrollador Web y Móvil"
+  description="Porfolio de Carlos Albarrán, desarrollador web y móvil especializado en Angular, TypeScript, Tailwind CSS y Flutter."
 >
   <main class="px-4">
     <SectionContainer class="py-16 md:py-36">
@@ -39,6 +43,14 @@ import TitleSection from "@/components/TitleSection.astro"
       <Projects />
     </SectionContainer>
 
+    <SectionContainer id="conocimientos">
+      
+      <TitleCenter>
+        Tecnologías y Habilidades
+      </TitleCenter>
+      <Conocimientos />
+    </SectionContainer>
+
     <SectionContainer id="sobre-mi">
       <TitleSection>
         <ProfileCheck class="size-8" />
@@ -46,6 +58,8 @@ import TitleSection from "@/components/TitleSection.astro"
       </TitleSection>
       <AboutMe />
     </SectionContainer>
+
+    
   </div>
   </main>
 </Layout>

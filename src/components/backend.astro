@@ -1,0 +1,36 @@
+---
+import docker from "./icons/backend/docker-svgrepo-com.svg";
+import sqlserver from "./icons/backend/microsoftsqlserver-svgrepo-com.svg";
+import mysql from "./icons/backend/mysql-logo-svgrepo-com.svg";
+import nodejs from "./icons/backend/nodejs-svgrepo-com.svg";
+import php from "./icons/backend/php-svgrepo-com.svg";
+import spring from "./icons/backend/spring-svgrepo-com.svg";
+
+const backendSkills = [
+    { name: "PHP", icon: php },
+    { name: "SQL Server", icon: sqlserver },
+    { name: "Spring Boot", icon: spring },
+    { name: "MySQL", icon: mysql },
+    { name: "Node.js", icon: nodejs },
+    { name: "Docker", icon: docker },
+
+];
+---
+
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 justify-items-center md:mt-12 sm:mt-0">
+  {backendSkills.map((skill) => (
+    <div class="flex flex-col items-center gap-1 p-2 ">
+      <img
+        src={skill.icon.src}
+        alt={skill.name}
+        class="w-12 h-12"
+      />
+      <span class="text-sm text-center text-black dark:text-white transition-colors duration-300">
+        {skill.name}
+      </span>
+    </div>
+  ))}
+</div>
+
+

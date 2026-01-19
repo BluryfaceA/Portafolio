@@ -1,0 +1,49 @@
+---
+import htmlSvg from "./icons/frontend/html-svgrepo-com.svg";
+import cssSvg from "./icons/frontend/css-3-svgrepo-com.svg";
+import JavaScript from "./icons/frontend/javascript-logo-svgrepo-com.svg";
+import TypeScript from "./icons/frontend/typescript-icon-svgrepo-com.svg";
+import Angular from "./icons/frontend/angular-icon-svgrepo-com.svg";
+import React from "./icons/frontend/react-svgrepo-com.svg";
+import Vue from "./icons/frontend/vue-svgrepo-com.svg";
+import Nextjs from "./icons/frontend/next-dot-js-svgrepo-com.svg";
+import Tailwind from "./icons/frontend/tailwind-svgrepo-com.svg";
+import Bootstrap from "./icons/frontend/bootstrap-4-logo-svgrepo-com.svg";
+import java from "./icons/frontend/java-svgrepo-com.svg";
+import flutter from "./icons/frontend/flutter-svgrepo-com.svg";
+
+const frontendSkills = [
+  { name: "HTML", icon: htmlSvg },
+  { name: "CSS", icon: cssSvg },
+  { name: "JavaScript", icon: JavaScript },
+  { name: "TypeScript", icon: TypeScript },
+  { name: "Angular", icon: Angular },
+  { name: "React", icon: React },
+  { name: "Vue", icon: Vue },
+  { name: "Next.js", icon: Nextjs },
+  { name: "Tailwind CSS", icon: Tailwind },
+  { name: "Bootstrap", icon: Bootstrap },
+  { name: "Java", icon: java }, 
+  { name: "Flutter", icon: flutter },
+];
+---
+
+
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4 justify-items-center mt-4">
+  {frontendSkills.map((skill) => (
+    <div class="flex flex-col items-center gap-1 p-2">
+      <img
+        src={skill.icon.src}
+        alt={skill.name}
+        class="w-12 h-12"
+      />
+      <span
+        class="text-sm text-center text-black dark:text-white transition-colors duration-300"
+      >
+        {skill.name}
+      </span>
+    </div>
+  ))}
+</div>
+
+

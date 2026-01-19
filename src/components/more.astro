@@ -1,0 +1,122 @@
+---
+//
+import git from "./icons/more/git-svgrepo-com.svg";
+import GitHub from "./icons/GitHub.astro";
+import ramas from "./icons/more/branch-svgrepo-com.svg";
+import npm from "./icons/more/npm-icon-svgrepo-com.svg";
+import vscode from "./icons/more/vscode3-svgrepo-com.svg";
+
+//habilidades blandas y metodologías
+import check from "./icons/SoftSkills/checkk.svg";
+
+---
+
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+  <!-- Herramientas & Workflow -->
+  <div
+    class="relative w-full p-6 rounded-2xl
+           bg-black/10 dark:bg-white/10
+           backdrop-blur-md
+           border border-white/10
+           shadow-md
+           transition-all duration-300
+           hover:shadow-xl hover:-translate-y-1 hover:scale-[1.02]
+           group transition-colors duration-300"
+  >
+    <h3 class="mb-3 text-lg font-semibold
+               text-dark dark:text-white">
+      Herramientas & Workflow
+    </h3>
+
+    <ul class="space-y-1 text-sm 
+               text-dark dark:text-white mt-4">
+      <li>
+        <div class=" flex flex-rows mr-2 items-center gap-2">
+          <img src={git.src} alt="Git Icon" class="size-5"/>  Git
+      </div>
+      </li>
+
+        <li>
+        <div class=" flex flex-rows mr-2 items-center gap-2">
+          <GitHub />  GitHub
+      </div>
+      </li>
+
+      
+      <li>
+         <div class=" flex flex-rows mr-2 items-center gap-2">
+          <img src={ramas.src} alt="Ramas Icon" class="size-5"/>  Flujos de trabajo con ramas
+      </div>
+      </li>
+
+        <li>
+         <div class=" flex flex-rows mr-2 items-center gap-2">
+          <img src={npm.src} alt="npm Icon" class="size-5"/>  Gestion de paquetes de dependencias
+      </div>
+      </li>
+
+        <li>
+         <div class=" flex flex-rows mr-2 items-center gap-2">
+          <img src={vscode.src} alt="vscode Icon" class="size-5"/>  Entornos de desarrollo VSCode
+      </div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Habilidades blandas & metodologías -->
+  <div
+    class="relative w-full p-6 rounded-2xl
+           bg-black/10 dark:bg-white/10
+           backdrop-blur-md
+           border border-white/10
+           shadow-md
+           transition-all duration-300
+           hover:shadow-xl hover:-translate-y-1 hover:scale-[1.02]
+           group transition-colors duration-300"
+  >
+    <h3 class="mb-3 text-lg font-semibold
+               text-dark dark:text-white">
+      Habilidades & Metodologías
+    </h3>
+
+    <ul class="space-y-1 text-sm
+               text-dark dark:text-white transition-colors duration-300 ">
+      <li>
+        <div class=" flex flex-rows mr-2 items-center gap-2">
+          <img src={check.src} alt="Check Icon" class="size-5"/> Comunicación asertiva
+      </div>
+        </li>
+      <li>
+        <div class=" flex flex-rows mr-2 items-center gap-2">
+          <img src={check.src} alt="Check Icon" class="size-5"/> Trabajo en equipo
+      </div>
+        </li>
+      <li>
+        <div class=" flex flex-rows mr-2 items-center gap-2">
+          <img src={check.src} alt="Check Icon" class="size-5"/> Resolución de problemas
+      </div>
+        </li>
+      <li>
+        <div class=" flex flex-rows mr-2 items-center gap-2">
+          <img src={check.src} alt="Check Icon" class="size-5"/> Buenas prácticas de desarrollo
+      </div>
+        </li>
+      <li>
+        
+          <div class=" flex flex-rows mr-2 items-center gap-2">
+          <img src={check.src} alt="Check Icon" class="size-5"/> Arquitectura limpia
+      </div>
+        </li>
+
+          <li>
+        
+          <div class=" flex flex-rows mr-2 items-center gap-2">
+          <img src={check.src} alt="Check Icon" class="size-5"/> Inglés
+      </div>
+        </li>
+    </ul>
+  </div>
+
+</div>

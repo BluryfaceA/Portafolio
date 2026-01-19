@@ -1,20 +1,36 @@
 ---
 import ExperienceItem from "./ExperienceItem.astro"
 const EXPERIENCE = [
+
   {
-    date: "Actualmente...",
-    title: "Creador de Contenido",
-    company: "Twitch",
+    date: "08/2025 – 10/2025",
+    title: "Frontend Developer(FREELANCE)",
+    company: "FMSAC ",
     description:
-      "Divulgo sobre programación y desarrollo web en diferentes plataformas. Galardonado como mejor creador de contenido de habla no-inglesa en 2022 y mejor comunidad en 2023 por GitHub.",
-    link: "https://twitch.tv/midudev",
+      "Encargado del mantenimiento, rediseño e implementación de nuevas funcionalidades en SIDIFUA, una aplicación web orientada a la gestión y digitalización de atenciones médicas. El sistema permite administrar fichas médicas electrónicas (FUA), resultados de laboratorio, reportes clínicos y procesos administrativos desde una plataforma centralizada. Mi labor se centró en optimizar la experiencia del usuario, mejorar la eficiencia del sistema y garantizar la trazabilidad y seguridad en la gestión de la información médica.",
+
   },
-  {
-    date: "Septiembre 2022",
-    title: "Principal Frontend Engineer",
-    company: "Adevinta Spain",
+   {
+    date: " 05/2025 – 07/2025",
+    title: "Movile Developer(FREELANCE)",
+    company: "Teki-Soluciones",
     description:
-      "Responsable de la plataforma, componentes y utilidades para la creación y desarrollo de aplicaciones web. Mejora de un 30% en la entrega de software. Implantación de medidas de integración continua y despliegue con A/B testing en más de 15 equipos.",
+      "Formé parte del desarrollo móvil de la aplicación de gestión de recursos de Teki, aplicando buenas prácticas de programación con Flutter para asegurar un producto eficiente y escalable.",
+  },
+   {
+    date: " 01/2025 – 04/2025",
+    title: "Frontend Developer(FREELANCE)",
+    company: "Guardsoft",
+    description:
+      "Encargado del desarrollo de la aplicación de facturación electrónica \"Kallpa Admin\", implementando frontend con Angular (TypeScript), Tailwind CSS y REST API para lograr una solución escalable, segura y de alto rendimiento.",
+  },
+    {
+    date: "09/2024-01/2025",
+    title: "Desarrollador Frontend",
+    company: "FireTensorSAC",
+    description:
+      "Parte del equipo de desarrollo de \"Forces Gym\", una aplicación móvil para entrenamientos personalizados. Implementación de interfaces de usuario atractivas y funcionales utilizando Flutter, mejorando la experiencia del usuario y optimizando el rendimiento de la aplicación.",
+    
   },
 ]
 ---
@@ -22,7 +38,7 @@ const EXPERIENCE = [
 <ol class="relative mt-16">
   {
     EXPERIENCE.map((experience) => (
-      <li class="">
+      <li class="text-left  last:mb-0 text-gray-800 dark:text-gray-300 text-justify">
         <ExperienceItem {...experience} />
       </li>
     ))
