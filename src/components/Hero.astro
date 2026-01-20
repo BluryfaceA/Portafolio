@@ -5,13 +5,14 @@ import LinkedInIcon from "@/components/icons/LinkedIn.astro"
 import MailIcon from "@/components/icons/Mail.astro"
 import SocialPill from "@/components/SocialPill.astro"
 import GitHub from "./icons/GitHub.astro"
+import Download from "./icons/download.astro"
 ---
 
 <div class="max-w-xl mt-11 md:mt-0 lg:mt-0 px-4 md:px-0">
   <div class="flex gap-4 mb-4">
     <img
       class="rounded-full shadow-lg size-16"
-      src="/public/black.webp"
+      src="/images/black.webp"
       alt={personalImageAlt}
     />
     <a
@@ -34,7 +35,7 @@ import GitHub from "./icons/GitHub.astro"
   >
   Más de 1 año de experiencia en desarrollo web y móvil. 
   <strong>Ingeniero de Sistemas,</strong>
-   especializado en Angular, TypeScript, Tailwind CSS y Flutter. Apasionado por crear aplicaciones eficientes, con buen diseño y alto rendimiento.
+   especializado en <strong>Desarrollo Frontend y Mobile</strong>, de la mano con Angular, TypeScript, Tailwind CSS y Flutter. Apasionado por crear aplicaciones eficientes, con buen diseño y alto rendimiento.
   
   </p>
   
@@ -53,5 +54,15 @@ import GitHub from "./icons/GitHub.astro"
       <GitHub class="size-4" />
       GitHub
     </SocialPill>
+
+  <SocialPill
+  href="/cv/Carlos-Albarran-CV.pdf"
+  download="Carlos-Albarran-CV.pdf"
+>
+  <Download class="size-4" />
+  Descargar CV
+</SocialPill>
+
+
   </nav>
 </div>
